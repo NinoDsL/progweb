@@ -22,4 +22,5 @@ INSERT INTO question (ennonce, reponse, points) VALUES
 ("Est-ce que le renard gris possède 66 chromosomes ?", "Oui", 40),
 ("3x - 4 + 8 = 1 ?", "Faux", 20);
 
+CREATE USER 'John-Pork'@'localhost' IDENTIFIED BY 'AIYGIWGWYAIYDIWDWY'
 
